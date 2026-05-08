@@ -1,0 +1,13 @@
+name = "iptv-proxy-worker"
+main = "worker.js"
+compatibility_date = "2024-12-18"
+
+# No environment variables, no secrets – just a pure proxy.
+
+# Optional: add a custom domain route (replace with your actual zone)
+# routes = [
+#   { pattern = "proxy.yourdomain.com/*", zone_name = "yourdomain.com" }
+# ]
+
+# If you want to use a KV store for dynamic logging or rate limiting, you can add it later.
+# For now, this is minimal and ready to deploy.
